@@ -43,10 +43,3 @@ Berikut adalah **slide presentasi** yang membahas konsep-konsep keamanan sistem 
 - **Umum**: Data publik yang memerlukan perlindungan minimal.
 
 ---
-
-Semoga presentasi ini membantu Anda dalam mengajarkan konsep-konsep keamanan sistem informasi kepada mahasiswa Anda! 📊🔒
-
-Source: Conversation with Bing, 3/23/2024
-(1) PPT - KEAMANAN SISTEM PowerPoint Presentation, free download - SlideServe. https://www.slideserve.com/hisano/keamanan-sistem.
-(2) PPT - Keamanan Sistem Informasi PowerPoint Presentation, free download .... https://www.slideserve.com/cade/keamanan-sistem-informasi.
-(3) PPT - Keamanan Sistem Informasi PowerPoint Presentation, free download .... https://www.slideserve.com/siran/keamanan-sistem-informasi.
